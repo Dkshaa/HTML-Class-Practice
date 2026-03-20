@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <h1>FORM</h1>
+    <form>
+        <div>
+            <label for="user">Username:</label>
+        <input 
+            id="user"
+            type = "text" 
+            placeholder="Enter your name"
+        >
+        </div>
+        <div>
+            <label for="email">Email:</label>
+        <input 
+            id="email"
+            type = "email" 
+            placeholder="Enter your email"
+        >
+        </div>
+        <label for="num">Enter Your Age:</label>
+        <input 
+            id="num"
+            type="number"
+            name=""
+            min="18"
+            max="35">
+        <div>
+            <labe for="pw">password:</labe>
+            <input type="password" id="pw" name="">
+        </div>
+        <!--Date-->
+        <div>
+            <label for="dt">Date</label>
+            <input id="dt" type="date" name="">
+        </div>
+
+        <!--Phone Nbr-->
+        <label for="phn">Phone Number</label>
+        <input type="tel" name="phone_number" id="phn">
+        <br>
+
+        <!--Radio Button for single choice selection-->
+        <div>
+            <label for="gen">Male</label>
+            <input  name="gender" type="radio" id="gen">
+
+            <label for="fml">Female</label>
+            <input name="gender" type="radio" id="fml">
+
+            <label for="ot">Other</label>
+            <input name="gender" type="radio" id="ot">
+        </div>
+
+        <div>
+            <!--Checkbox for multiple selection,in this case value is the one that goes to backend-->
+            <label for="check">Enter Your Skills:</label>
+
+            <input type="checkbox" id="html" name="skills" value="HTML">
+            <label for="html">HTML</label>
+            
+
+            <label for="java">Java</label>
+            <input type="checkbox" id="java" name="skills" value="Java">
+
+            <label for="python">Python</label>
+            <input type="checkbox" id="python" name="skills" value="Python">
+        </div>
+        <br><br>
+        <!--Fieldset & legend to group elements for structure & readability-->
+        
+            <fieldset>
+                <legend>Current Address</legend>
+                <label for="ctr">Country:</label>
+                <input type="text" name="" id="ctr">
+                <br>
+                <label for="st">State:</label>
+                <input type="text" name="" id="st">
+                <br>
+                <label for="cty">City:</label>
+                <input type="text" name="" id="cty">
+            </fieldset>
+        
+        
+        <br><br>
+        <button type="submit">Click Me</button>
+        <input type="button" value="Reset" >
+
+        <br><br>
+        <!--Dropdrown-->
+        <label for ="cntry">Select Your country:</label>
+        <select name="" size="3" id="cntry">
+            <option value="">Select an Option</option>
+            <option value="Nep">Nepal</option>
+            <option value="Cna">China</option>
+            <option value="Ind">India</option>
+            <option value="United States">United States</option>
+        </select>
+        <br>
+        <hr>
+        <!--datalist-->
+        <label for="">Enter Your Hobby:</label>
+        <input type="text" list="hobby">
+        <datalist id="hobby">
+            <option value="sing">
+            <option value="dance">
+            <option value="draw">
+            <option value="read">
+        </datalist>
+        <br>
+        <div>
+            <label for="">Your Feedback</label>
+            <textarea maxlenth="50" rols="10"  cols="40" id=""></textarea>
+        </div>
+        
+    </form>
+</body>
+</html>
